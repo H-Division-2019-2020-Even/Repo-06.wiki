@@ -8,5 +8,10 @@ The information source to be searched are
     The above youtube video of a peda making machine.
 
 2. What are the existing solutions to the problem?
+* Peda Making Machine in Rajkot, Gujarat
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/peda_machine_rajkot.jpg)
+* Peda Making Machine in Coimbatore, Tamil Nadu
+
 
 
