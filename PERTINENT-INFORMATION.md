@@ -13,5 +13,10 @@ The information source to be searched are
 ![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/peda_machine_rajkot.jpg)
 * Peda Making Machine in Coimbatore, Tamil Nadu
 
+![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/peda_machine_coimbatore_tamilnadu.jpg)
+* Peda Making Machine in Patiala, Punjab
+
+
+
 
 
