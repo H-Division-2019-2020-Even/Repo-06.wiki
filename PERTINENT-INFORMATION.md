@@ -47,14 +47,22 @@ food.
 
  4. What all components and subcomponents do you  feel are needed for your projects?
    list our each component with details you have found out.
-   1. containers.
-   2. dc motors.
-   3. Arduino board.
-   4. stands for grip.
-   5. jumper wiers.
-   6. switch.
-   7. connecters.
-   8. cutting components
+
+   (1) containers.
+
+   (2) dc motors.
+
+   (3) Arduino board.
+
+   (4) stands for grip.
+
+   (5) jumper wiers.
+
+   (6) switch.
+
+   (7) connecters.
+
+   (8) cutting components
 
 |sl no|components or parts used|mechanism /working principle identified|links|
 |-----|------|----|----|
