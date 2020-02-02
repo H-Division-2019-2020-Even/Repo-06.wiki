@@ -71,6 +71,9 @@ food.
 |3|ir sensor|An infrared sensor is an electronic instrument that is used to sense certain characteristics of its surroundings. It does this by either emitting or detecting infrared radiation. Infrared sensors are also capable of measuring the heat being emitted by an object and detecting motion.|https://www.youtube.com/watch?v=zq51oZMzyP0
 |4|arduino|The Arduino board is connected to a computer via USB, where it connects with the Arduino development environment (IDE). The user writes the Arduino code in the IDE, then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.|https://www.youtube.com/watch?v=IcEb--n0Vhk
 
+6.What direct solutions are available for the need statements given for you?List all those solutions with images and brief description with proper citation.
+![pedha making machine](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1yiyZYwD_uo&psig=AOvVaw1lqDaWDRwqr8rUjcLHDWXe&ust=1580722685280000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDR_4zJsucCFQAAAAAdAAAAABAE)
+
 
 
 
