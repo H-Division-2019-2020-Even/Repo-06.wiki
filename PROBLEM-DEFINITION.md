@@ -30,6 +30,7 @@ Table 1:questions and answers
 
 ###  1.3 Identifying Client's Objective 
 | Sl.no | Objective |
+| --- | --- |
 | 1 | Machine should be semi automatic |
 | 2 | Machine should be portable |
 | 3 | Machine should be User Friendly |
