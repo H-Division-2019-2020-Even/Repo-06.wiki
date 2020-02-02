@@ -1,4 +1,11 @@
 ## 1. Problem definition:
-Design a pedha making machine which is handy and easily portable,it should be used for domestic purposes,it should have an indication system to show power supply,count of pedhas and process completion.The machine should make one pedha per minute,it should work continuously for three hours,it should hold a dough of about a kilogram,it should make pedhas of about 2 cm diameter,it should cost less than 4000 rupees.The machine should make Dharwad Pedhas,it should be semi-automatic(i.e. the making of pedha dough is manual and process of cutting,rolling and sprinkling of sugar and dispensing is automatic),it should perform functions like cutting,rolling,sprinkling and dispensing.
+**Need statement:** A shop prepares Dharwad pedhas. Due to the increase in number of costumers,the owner wishes to prepare them in a greater pace using a semi automatic pedha making machine. 
 
 ### 1.1 Question and answer
+Table 1:questions and answers
+
+| Sl no.| Question  | Answer   | Objective/Function/Constraint |
+| --- | --- | --- | --- |
+| 1. | Should the machine be manual or automatic | The machine should be semi-automatic(mixing of dough should be manual) | Objective |
+| 2. | Should the machine be fixed or portable | The machine should be portable | Objective |
+| 3. | What should be the weight of the machine | Less than 3 kgs | Constraint |
