@@ -9,31 +9,36 @@ Table 1:questions and answers
 | 1. | Should the machine be manual or automatic? | The machine should be semi-automatic(mixing of dough should be manual) | Objective |
 | 2. | Should the machine be fixed or portable? | The machine should be portable | Objective |
 | 3. | What should be the weight of the machine? | Less than 3 kgs | Constraint |
-| 4. | How much space is available to place the machine? | Around 3 sq.ft | Constraint |
-| 5. | How many Pedas should be made in a minute? | Around 2 Pedas | Constraint |
-| 6. | What should be the size of Peda? | 3 cm in diameter | Constraint |
-| 7. | Should the machine be User-Friendly | Yes | Objective |
-| 8. | What should be the capacity of the container | At least 2 kg | Constraint |
-| 9. | How much should be the cost of the machine | Within Rs.4000 | Constraint |
-| 10. | What features should be included in the machine | 1.It should have process completion indicator. 2.It should count number of pedas prepared. | Function |
-| 11. | What should be the quality of the machine | It should be hygienic | Objective |
-| 12. | Will it be able to coat Pedas with sugar | Yes | Function |
+| 4. | What should be the size of the pedha? | Pedhas should be about 2cm in diameter | Constraint |
+| 5. | How many pedhas it should make in a minute? | It should make 1 pedha per minute | Constraint |
+| 6. | How much should it cost? | It should cost less than Rs 4000 | Constraint |
+| 7. | How much dough should it hold? | It should hold dough of about 1 kg | Constraint |
+| 8. | What are the other expected features? | * It should have a facility to indicate power supply* It should have an indicator to show the completion of the process | Functions |
+| 9. | For how many hours should the machine work continuosly? | It should work for 3 hours | Constraint |
 
-### 1.2 Basic Survey and Requirements
-| Observation from survey | Requirements|
-| --- | --- |
-| 1. Weight of the machine | It should be easy to move |
-| 2. No of operations | The machine should work fine for at least 8 to 10 attempts|
-| 3. Cost | Machine should be built under Rs.4000 |
-| 4. No of pedas made | The machine should be able to prepare at least 2 pedas per minute |
-| 5. Materials to be used | Materials should be of food grade and easy to clean |
 
-###  1.3 Identifying Client's Objective 
-| Sl.no | Objective |
+### Identifying Objectives
+| Sl no. | Objectives |
 | --- | --- |
-| 1 | Machine should be semi automatic |
-| 2 | Machine should be portable |
-| 3 | Machine should be User Friendly |
-| 4 | Machine should be Hygienic |
-  
-  
+| 1. | Machine should be semi automatic |
+| 2. | The machine should be portable |
+
+### Identifying Constraints
+| Sl no. | Constraints |
+| --- | --- |
+| 1. | The machine should weigh about 3 kgs |
+| 2. | The pedhas should be about 2 cm in diameter |
+| 3. | The machine should make 1 pedha per minute |
+| 4. | The machine should cost less than Rs 4000 |
+| 5. | The machine should hold dough of about 1 kg |
+| 6. | The machine should continuously work for 3 hours |
+
+### Identifying the functions
+| Sl no. | Functions |
+| --- | --- |
+| 1. | The machine should make pedhas |
+| 2. | The machine should indicate power supply and completion of process |
+| 3. | The machine should cut,shape(rolling),sprinkling sugar and dispensing |
+
+## ## Problem definition:
+Design a pedha making machine which is handy and easily portable,it should be used for domestic purposes,it should have an indication system to show power supply,count of pedhas and process completion.The machine should make one pedha per minute,it should work continuously for 3 hours,it should hold dough of about a kilogram,it should make pedhas of about 2 cm diameter,it should cost less than Rs 4000.The machine should make Dharwad pedhas,it should be semi automatic(i.e.the making of pedha dough is manual and process of cutting,rolling,sprinkling of sugar and dispensing is automatic). 
