@@ -19,4 +19,20 @@ Table 1:questions and answers
 | 11. | What should be the quality of the machine | It should be hygienic | Objective |
 | 12. | Will it be able to coat Pedas with sugar | Yes | Function |
 
+### 1.2 Basic Survey and Requirements
+| Observation from survey | Requirements|
+| --- | --- |
+| 1. Weight of the machine | It should be easy to move |
+| 2. No of operations | The machine should work fine for at least 8 to 10 attempts|
+| 3. Cost | Machine should be built under Rs.4000 |
+| 4. No of pedas made | The machine should be able to prepare at least 2 pedas per minute |
+| 5. Materials to be used | Materials should be of food grade and easy to clean |
+
+###  1.3 Identifying Client's Objective 
+| Sl.no | Objective |
+| 1 | Machine should be semi automatic |
+| 2 | Machine should be portable |
+| 3 | Machine should be User Friendly |
+| 4 | Machine should be Hygienic |
+  
   
