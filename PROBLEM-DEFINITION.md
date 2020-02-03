@@ -41,6 +41,7 @@ Table 1:questions and answers
 | 1. | The machine should make pedhas |
 | 2. | The machine should indicate power supply and completion of process |
 | 3. | The machine should cut,shape(rolling),sprinkling sugar and dispensing |
+| 4. | The machine should count the number of pedas. |
 
 ## ## Problem definition:
 Design a pedha making machine which is handy and easily portable,it should be used for domestic purposes,it should have an indication system to show power supply,count of pedhas and process completion.The machine should make one pedha per minute,it should work continuously for 3 hours,it should hold dough of about a kilogram,it should make pedhas of about 2 cm diameter,it should cost less than Rs 4000.The machine should make Dharwad pedhas,it should be semi automatic(i.e.the making of pedha dough is manual and process of cutting,rolling,sprinkling of sugar and dispensing is automatic). 
