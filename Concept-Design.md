@@ -10,3 +10,5 @@
 |4.|OUTPUT| Buzzers| LCD Screen Display| LED Indicator| Speaker|
 | | |![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/speakers.jpg) |![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/lcd_screen_display.jpg)|![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/led_indicator.jpg) | ![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/speakers.jpg)|
 
+## CONCEPT GENERATION
+### cONCEPT 1
