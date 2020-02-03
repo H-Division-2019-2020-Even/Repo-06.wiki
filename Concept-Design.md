@@ -5,4 +5,5 @@
 | | |![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/infrared_sensor.jpg)|![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/proximity_sensor.jpg) | ![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/ultrasonic_sensor.jpg)|![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/photoelectric_sensor.jpg) |
 |2.|DISPENSING| Conveyer Belt| Roller Conveyer| Pneumatic Conveyer| Chute Conveyer|
 | | |![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/conveyer.jpg)|![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/roller.jpg) |![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/pneumatic.jpg) |![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/chute_conveyer.jpg) |
+|3.|CUTTING| Rollers| | | |
 
