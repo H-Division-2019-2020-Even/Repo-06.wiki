@@ -22,6 +22,8 @@ Table 1:questions and answers
 | --- | --- |
 | 1. | Machine should be semi automatic |
 | 2. | The machine should be portable |
+| 3. | Machine should be hygenic |
+| 4. | Machine should make pedas |
 
 ### Identifying Constraints
 | Sl no. | Constraints |
