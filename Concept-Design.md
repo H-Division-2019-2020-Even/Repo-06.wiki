@@ -18,3 +18,53 @@
 ### CONCEPT 3
 ![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/IMG_20200203_090346.jpg)
 
+## 2.6 CONCEPT SELECTION
+### 2.6.1 Weightage to objective
+|Sl. No. | Objectives | Weightages |
+|--|--|--|
+|1.| Semi-Automatic| |
+|2.| Hygienic| |
+|3.| Portability| |
+|4.| User-Friendly| |
+###  2.6.2 Pugh Chart
+|Objectives| Concept 1| Concept 2| Concept 3| Concept 4| Concept 5|
+|--|--|--|--|--|--|
+| Semi-Automatic| | | | | |
+| Hygienic| | | | | |
+| Portability| | | | | |
+| User-Friendly| | | | | |
+| +Score| | | | | |
+| -Score| | | | | |
+| Total| | | | | |
+### 2.6.3 Justification
+|Concepts|Objectives|Score Given|Justification|
+|--|--|--|--|
+|Concept 1| | | |
+| |Semi-Automatic| | |
+| |Hygienic| | |
+| |Portability| | |
+| |User-Friendly| | |
+|Concept 2| | | |
+| |Semi-Automatic| | |
+| |Hygienic| | |
+| |Portability| | |
+| |User-Friendly| | |
+|Concept 3| | | |
+| |Semi-Automatic| | |
+| |Hygienic| | |
+| |Portability| | |
+| |User-Friendly| | |
+|Concept 4| | | |
+| |Semi-Automatic| | |
+| |Hygienic| | |
+| |Portability| | |
+| |User-Friendly| | |
+|Concept 5| | | |
+| |Semi-Automatic| | |
+| |Hygienic| | |
+| |Portability| | |
+| |User-Friendly| | |
+
+### 2.6.4 Selected Design
+
+
