@@ -22,10 +22,10 @@
 ### 2.6.1 Weightage to objective
 |Sl. No. | Objectives | Weightages |
 |--|--|--|
-|1.| Semi-Automatic| |
-|2.| Hygienic| |
-|3.| Portability| |
-|4.| User-Friendly| |
+|1.| Semi-Automatic| 5|
+|2.| Hygienic| 9|
+|3.| Portability| 7|
+|4.| User-Friendly| 6|
 ###  2.6.2 Pugh Chart
 |Objectives| Concept 1| Concept 2| Concept 3| Concept 4| Concept 5|
 |--|--|--|--|--|--|
