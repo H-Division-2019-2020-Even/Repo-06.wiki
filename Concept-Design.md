@@ -29,41 +29,41 @@
 ###  2.6.2 Pugh Chart
 |Objectives| Concept 1| Concept 2| Concept 3| Concept 4| Concept 5|
 |--|--|--|--|--|--|
-| Semi-Automatic| | | | | |
-| Hygienic| | | | | |
-| Portability| | | | | |
-| User-Friendly| | | | | |
-| +Score| | | | | |
-| -Score| | | | | |
-| Total| | | | | |
+| Semi-Automatic| + | Datum | - | 0 | ++ |
+| Hygienic| + | Datum | 0 | + | + |
+| Portability| 0 | Datum | + | 0 | 0 |
+| User-Friendly| + | Datum | -- | - | + |
+| +Score| 20 | 0 | 16 | 9 | 25 |
+| -Score|0 | 0 | -17 | -6 |  0 |
+| Total| 20 | 0 | 1 | 3 | 25 |
 ### 2.6.3 Justification
 |Concepts|Objectives|Score Given|Justification|
 |--|--|--|--|
 |Concept 1| | | |
-| |Semi-Automatic| | |
-| |Hygienic| | |
-| |Portability| | |
-| |User-Friendly| | |
+| |Semi-Automatic| + | All functions are automatic except dispensing |
+| |Hygienic| + | Hygiene is maintained because parts used are hygienic |
+| |Portability| 0 | The machine is not easily portable as the parts are separable |
+| |User-Friendly| + | Everything is automatic except putting in the dough |
 |Concept 2| | | |
-| |Semi-Automatic| | |
-| |Hygienic| | |
-| |Portability| | |
-| |User-Friendly| | |
+| |Semi-Automatic| Datum |  |
+| |Hygienic| Datum | |
+| |Portability| Datum | |
+| |User-Friendly| Datum | |
 |Concept 3| | | |
-| |Semi-Automatic| | |
-| |Hygienic| | |
-| |Portability| | |
-| |User-Friendly| | |
+| |Semi-Automatic| - | |
+| |Hygienic| 0 | |
+| |Portability| + | |
+| |User-Friendly| -- | |
 |Concept 4| | | |
-| |Semi-Automatic| | |
-| |Hygienic| | |
-| |Portability| | |
-| |User-Friendly| | |
+| |Semi-Automatic| 0 | |
+| |Hygienic| + | |
+| |Portability| - | |
+| |User-Friendly| - | |
 |Concept 5| | | |
-| |Semi-Automatic| | |
-| |Hygienic| | |
-| |Portability| | |
-| |User-Friendly| | |
+| |Semi-Automatic| ++ | |
+| |Hygienic| ++ | |
+| |Portability| 0 | |
+| |User-Friendly| + | |
 
 ### 2.6.4 Selected Design
 
