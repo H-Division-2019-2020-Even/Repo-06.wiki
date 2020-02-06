@@ -45,25 +45,25 @@
 | |Portability| 0 | The machine is not easily portable as the parts are separable |
 | |User-Friendly| + | Everything is automatic except putting in the dough |
 |Concept 2| | | |
-| |Semi-Automatic| Datum |  |
-| |Hygienic| Datum | |
-| |Portability| Datum | |
-| |User-Friendly| Datum | |
+| |Semi-Automatic| Datum |The machine needs the dough to be put in |
+| |Hygienic| Datum | The parts used are clean and safe |
+| |Portability| Datum | The machine is quite portable |
+| |User-Friendly| Datum | The machine requires the dough to be put in |
 |Concept 3| | | |
-| |Semi-Automatic| - | |
-| |Hygienic| 0 | |
-| |Portability| + | |
-| |User-Friendly| -- | |
+| |Semi-Automatic| - | Though,except dough input and dispensing all other functions are automatic,the manual processes here become tedious |
+| |Hygienic| 0 | Hygiene is maintained here,with reference to datum |
+| |Portability| + | The machine is portable as the machine is joint |
+| |User-Friendly| -- | The process of putting in dough and dispensing is tedious |
 |Concept 4| | | |
-| |Semi-Automatic| 0 | |
-| |Hygienic| + | |
-| |Portability| - | |
-| |User-Friendly| - | |
+| |Semi-Automatic| 0 | The process of putting the dough inn is manual |
+| |Hygienic| + | The machine is hygienic as parts used are clean and safe |
+| |Portability| - | The machine is not portable as the individual parts are difficult to be kept joint |
+| |User-Friendly| - | As the roller cutting mechanism is not easily available,the cutting part is difficult |
 |Concept 5| | | |
-| |Semi-Automatic| ++ | |
-| |Hygienic| ++ | |
-| |Portability| 0 | |
-| |User-Friendly| + | |
+| |Semi-Automatic| ++ | Except putting in the dough everything is automatic(here cutting mechanism is quite simple |
+| |Hygienic| ++ | The parts used are safe and clean |
+| |Portability| 0 | The machine is quite portable |
+| |User-Friendly| + | The machine only needs the dough to be put in |
 
 ### 2.6.4 Selected Design
 
