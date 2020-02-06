@@ -19,6 +19,8 @@
 ![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/IMG-20200206-WA0002.jpg)
 ### CONCEPT 4
 ![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/IMG-20200206-WA0003.jpg)
+### CONCEPT 5
+![](https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/IMG-20200206-WA0000.jpg)
 
 ## 2.6 CONCEPT SELECTION
 ### 2.6.1 Weightage to objective
