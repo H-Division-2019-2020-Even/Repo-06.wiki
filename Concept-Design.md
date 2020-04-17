@@ -70,5 +70,6 @@
 | |User-Friendly| + | The machine only needs the dough to be put in |
 
 ### 2.6.4 Selected Design
+Concept 1
 
 
