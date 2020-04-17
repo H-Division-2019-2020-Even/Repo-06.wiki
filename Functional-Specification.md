@@ -12,4 +12,6 @@
 
 # Subsystem 3:Sugar coating
 
-## Parts used:Cylinderical sugar container, DC motor,
+## Parts used:Cylinderical sugar container, DC motor,IR sensor,belt drive.
+
+## Functional specification:In this subsystem the cut and shaped dough balls fall into a container which is contained with powdered sugar.An IR sensor is placed near the container such that it can sense the dough balls falling into the container.As soon as the first dough ball falls into the container the sensor identifies it and the container starts rotating.This coats the sugar on the dough balls(pedhas) and are collected manually after coating
