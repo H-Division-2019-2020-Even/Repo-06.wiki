@@ -20,6 +20,7 @@ https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/slide.ipt
 https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/sugardrum1.ipt
 
 ## Assembly
+https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/ASSEMBLY.iam
 
 ## ZIP FILES
 https://github.com/H-Division-2019-2020-Even/Repo-06/blob/master/3D%20model.zip
