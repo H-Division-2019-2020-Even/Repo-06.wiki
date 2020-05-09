@@ -33,7 +33,7 @@
 ###  2.6.2 Pugh Chart
 |Objectives| Concept 1| Concept 2| Concept 3| Concept 4| Concept 5|
 |--|--|--|--|--|--|
-| Semi-Automatic| + | Datum | - | 0 | ++ |
+| Semi-Automatic| ++ | Datum | - | 0 | + |
 | Hygienic| + | Datum | 0 | + | + |
 | Portability| 0 | Datum | + | 0 | 0 |
 | User-Friendly| + | Datum | -- | - | + |
@@ -44,7 +44,7 @@
 |Concepts|Objectives|Score Given|Justification|
 |--|--|--|--|
 |Concept 1| | | |
-| |Semi-Automatic| + | All functions are automatic except dispensing |
+| |Semi-Automatic| ++ | All functions are automatic except dispensing(here cutting mechanism is quite simple) |
 | |Hygienic| + | Hygiene is maintained because parts used are hygienic |
 | |Portability| 0 | The machine is not easily portable as the parts are separable |
 | |User-Friendly| + | Everything is automatic except putting in the dough |
@@ -64,7 +64,7 @@
 | |Portability| - | The machine is not portable as the individual parts are difficult to be kept joint |
 | |User-Friendly| - | As the roller cutting mechanism is not easily available,the cutting part is difficult |
 |Concept 5| | | |
-| |Semi-Automatic| ++ | Except putting in the dough everything is automatic(here cutting mechanism is quite simple |
+| |Semi-Automatic| +| Except putting in the dough everything is automatic |
 | |Hygienic| ++ | The parts used are safe and clean |
 | |Portability| 0 | The machine is quite portable |
 | |User-Friendly| + | The machine only needs the dough to be put in |
